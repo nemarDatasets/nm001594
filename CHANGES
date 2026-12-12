@@ -1,0 +1,2 @@
+1.0.0 2026-12-12
+  - Convert the pinned source release's Experiment 1 combined epoched EEG arrays to BrainVision; omit Experiment 2 and other modalities.

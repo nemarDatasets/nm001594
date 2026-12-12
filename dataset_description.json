@@ -1,0 +1,31 @@
+{
+  "Name": "Data and code for \"Cortical responses to balance perturbations persist without active postural control\"",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "Upstream EEGLAB preprocessing and epoching; BrainVision format conversion"
+    }
+  ],
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Jansen, Daphne",
+    "Mensink, Lucas",
+    "Leeuwis, Matto",
+    "Forbes, Patrick"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.34894/JTBIBW",
+      "URL": "https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/JTBIBW&version=1.1",
+      "Version": "1.1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1113/JP290280"
+  ],
+  "EthicsApprovals": [
+    "The experimental protocol conformed to the Declaration of Helsinki and was approved by the Medical Research Ethics Committee Erasmus Medical Centre (NL76700.078.21, 14\u201004\u20102021)."
+  ]
+}

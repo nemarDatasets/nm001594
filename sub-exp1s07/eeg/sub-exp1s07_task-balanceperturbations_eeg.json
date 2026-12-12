@@ -1,0 +1,21 @@
+{
+  "TaskName": "balance perturbations",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": "n/a",
+  "EEGReference": "common",
+  "EEGChannelCount": 57,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingDuration": 200.0,
+  "RecordingType": "epoched",
+  "EpochLength": 2.5,
+  "Manufacturer": "TMSi",
+  "SoftwareFilters": {
+    "Upstream preprocessing": {
+      "Description": "Paper reports 1\u201340 Hz filtering, bad-channel removal, epoching, baseline correction and ICA artefact removal. The stored combined EEGLAB arrays are retained without further filtering."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "onset": {
+    "Description": "Seconds on the concatenated epoch storage axis, not elapsed experimental clock time."
+  },
+  "duration": {
+    "Description": "Stored epoch duration, or source event duration in seconds."
+  },
+  "trial_type": {
+    "Description": "epoch marks each retained 2.5-second epoch; source_marker retains the numerical EEGLAB event code without assigning an undocumented condition."
+  },
+  "value": {
+    "Description": "One-based source epoch index or original event code."
+  }
+}
