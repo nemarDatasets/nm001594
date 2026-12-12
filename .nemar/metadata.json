@@ -1,0 +1,111 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jansen, Daphne": {
+      "orcid": "0009-0004-9766-4790",
+      "affiliations": [
+        {
+          "name": "Erasmus MC",
+          "identifier": "https://ror.org/018906e22",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Mensink, Lucas": {
+      "orcid": "0009-0004-3113-7162",
+      "affiliations": [
+        {
+          "name": "Erasmus MC",
+          "identifier": "https://ror.org/018906e22",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Leeuwis, Matto": {
+      "orcid": "0009-0009-8728-0589",
+      "affiliations": [
+        {
+          "name": "Erasmus MC",
+          "identifier": "https://ror.org/018906e22",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Forbes, Patrick": {
+      "orcid": "0000-0002-0230-9971",
+      "affiliations": [
+        {
+          "name": "Erasmus MC",
+          "identifier": "https://ror.org/018906e22",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.34894/JTBIBW",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1113/JP290280",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001594",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001594",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data and code for \"Cortical responses to balance perturbations persist without active postural control\"",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "944 MB (12 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Derivative epoched scalp EEG from Experiment 1 of a study on cortical responses to balance perturbations with and without active postural control. It includes 10 participants with 80 epochs each, converted from EEGLAB arrays to BrainVision binary_float32 format. Epochs were recorded at 2048 Hz, with 57-62 channels retained after upstream channel removal. The conversion applies no further signal processing.",
+  "methods_description": "Scalp EEG was acquired at 2048 Hz from 64 channels, and upstream preprocessing included filtering, channel rejection, epoching, baseline correction and ICA cleaning. Each stored epoch is 2.5 s (5120 samples). The task included active Balance Control and passive No-Control perturbation trials. Epochs were concatenated for BrainVision storage, with boundaries listed in events.tsv.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "balance perturbation"
+    },
+    {
+      "term": "Postural Balance",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
+    },
+    {
+      "term": "cortical responses"
+    },
+    {
+      "term": "epoched data"
+    }
+  ],
+  "source_hash": "580ffd1b38ea34b880741ca3641bf0d77f3ebc126437fb987d489f6782d3fc66"
+}
