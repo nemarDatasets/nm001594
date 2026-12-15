@@ -1,7 +1,7 @@
 {
   "Name": "Data and code for \"Cortical responses to balance perturbations persist without active postural control\"",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
