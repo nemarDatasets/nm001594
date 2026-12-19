@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data and code for \"Cortical responses to balance perturbations persist without active postural control\"",
-  "description": "Derivative epoched scalp EEG from Experiment 1 of a study on cortical responses to balance perturbations with and without active postural control. It contains 10 participants with 80 epochs each, sampled at 2048 Hz, with 57-62 EEG channels remaining after upstream channel removal. The data were converted from EEGLAB arrays to BrainVision format with no further signal processing.",
-  "methods_description": "Scalp EEG was acquired at 2048 Hz from 64 channels. Upstream preprocessing included filtering, channel rejection, epoching, baseline correction and ICA cleaning. Epochs span -1 to 1.5 s relative to the perturbation origin. The task included active Balance Control and passive No-Control trials. Epochs were concatenated and stored in BrainVision binary_float32 format.",
+  "description": "Derivative epoched scalp EEG from Experiment 1 of a study on cortical responses to balance perturbations with and without active postural control. It includes 10 participants with 80 epochs each (800 epochs in total), sampled at 2048 Hz and converted from EEGLAB arrays to BrainVision binary_float32 format. The source paper's preprocessing is retained, and the conversion applies no further signal processing.",
+  "methods_description": "EEG was acquired at 2048 Hz from 64 channels. Upstream preprocessing included filtering, channel rejection (leaving 57-62 channels), epoching, baseline correction and ICA cleaning. Each epoch is 2.5 s (5120 samples). The task protocol included active Balance Control and passive No-Control perturbation trials.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -56,13 +56,10 @@
       "term": "balance perturbation"
     },
     {
-      "term": "Postural Balance",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
+      "term": "postural control"
     },
     {
-      "term": "cortical evoked responses"
+      "term": "cortical responses"
     },
     {
       "term": "epoched data"
@@ -105,7 +102,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "70a20089bd5d7c4c24da404d735d1012c45658a7dbe73a616603427965022583"
+  "source_hash": "e996e6d25a3a20103a6eda32e53a60534623fe0fa0891bcdf9996e86ce21af2e"
 }
